@@ -1,24 +1,50 @@
 # Agente G
 
-Agente G is a read-only VSCode extension for visualizing markdown-based agents, skills, and tools as a graph.
+Agente G é uma extensão read-only para VSCode, VSCodium e Antigravity que visualiza agentes, skills e tools definidos em Markdown como um grafo interativo.
 
-It keeps `.md` files as the source of truth. The graph helps you understand orchestration flows, handoffs, tools, skills, gates, and broken references without replacing the native editor in VSCode, VSCodium, or Antigravity.
+*Agente G is a read-only extension for VSCode, VSCodium, and Antigravity that visualizes Markdown-defined agents, skills, and tools as an interactive graph.*
 
-## Features
+Autor: Luiz A A Ferrarezi.
 
-- Scans markdown artifacts from configurable workspace globs.
-- Parses YAML frontmatter from `.agent.md`, `SKILL.md`, and related markdown docs.
-- Builds a graph with agents, skills, tools, gates, docs, and relationships.
-- Opens source markdown files when you click a graph node.
-- Reports duplicate nodes, missing handoff/tool/skill targets, and orphan nodes through VSCode diagnostics.
-- Runs entirely read-only in the first release.
+*Author: Luiz A A Ferrarezi.*
 
-## Commands
+Ela mantém os arquivos `.md` como fonte da verdade. O objetivo é melhorar navegação, rastreabilidade e entendimento dos fluxos sem substituir o editor padrão.
+
+*It keeps `.md` files as the source of truth. Its goal is to improve navigation, traceability, and flow understanding without replacing the standard editor.*
+
+## Funcionalidades
+
+- Escaneia artefatos Markdown a partir de globs configuráveis do workspace.
+- Lê frontmatter YAML em `.agent.md`, `SKILL.md` e documentos Markdown relacionados.
+- Monta um grafo com agentes, skills, tools, gates, documentos e relacionamentos.
+- Abre o arquivo Markdown original quando você clica em um nó do grafo.
+- Reporta nós duplicados, destinos ausentes e nós órfãos por diagnostics do VSCode.
+- Opera de forma totalmente read-only na primeira release.
+
+*Features*
+
+*- Scans Markdown artifacts from configurable workspace globs.*
+*- Reads YAML frontmatter from `.agent.md`, `SKILL.md`, and related Markdown documents.*
+*- Builds a graph with agents, skills, tools, gates, documents, and relationships.*
+*- Opens the original Markdown file when you click a graph node.*
+*- Reports duplicate nodes, missing targets, and orphan nodes through VSCode diagnostics.*
+*- Runs entirely read-only in the first release.*
+
+## Comandos
 
 - `Agente G: Open Agent Graph`
 - `Agente G: Refresh Agent Graph`
 
-## Configuration
+*Commands*
+
+*- `Agente G: Open Agent Graph`*
+*- `Agente G: Refresh Agent Graph`*
+
+## Configuração
+
+Use `agenteG.scanGlobs` para definir quais arquivos serão escaneados e `agenteG.maxFiles` para limitar o volume por workspace.
+
+*Use `agenteG.scanGlobs` to define which files are scanned and `agenteG.maxFiles` to limit the volume per workspace.*
 
 ```json
 {
@@ -32,9 +58,11 @@ It keeps `.md` files as the source of truth. The graph helps you understand orch
 }
 ```
 
-## Supported metadata
+## Metadados suportados
 
-Agente G reads common frontmatter fields:
+Agente G lê campos comuns de frontmatter para identificar nós e relações.
+
+*Agente G reads common frontmatter fields to identify nodes and relationships.*
 
 ```yaml
 ---
@@ -52,9 +80,15 @@ skills:
 ---
 ```
 
-Markdown links to other `.md` files are also shown as `references` edges when the target is scanned.
+Links Markdown para outros arquivos `.md` também aparecem como arestas `references` quando o destino é encontrado no escaneamento.
 
-## Development
+*Markdown links to other `.md` files also appear as `references` edges when the target is found during scanning.*
+
+## Desenvolvimento
+
+Instale as dependências, rode a validação completa e gere o pacote `.vsix`.
+
+*Install dependencies, run the full validation, and generate the `.vsix` package.*
 
 ```bash
 npm install
@@ -62,8 +96,12 @@ npm run check
 npm run package
 ```
 
-The packaged extension is emitted as `agente-g-0.1.0.vsix`.
+A extensão empacotada é gerada como `agente-g-0.1.1.vsix`.
 
-## Scope
+*The packaged extension is emitted as `agente-g-0.1.1.vsix`.*
 
-Release `0.1.0` is intentionally read-only. Creation templates, visual editing, and AI-assisted generation are deferred until the graph model proves useful.
+## Escopo
+
+A release `0.1.1` mantém o MVP intencionalmente read-only. Templates de criação, edição visual e geração assistida por IA ficam fora do MVP inicial.
+
+*Release `0.1.1` keeps the MVP intentionally read-only. Creation templates, visual editing, and AI-assisted generation are outside the initial MVP.*

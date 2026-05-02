@@ -2,7 +2,8 @@
   "name": "agente-g",
   "displayName": "Agente G",
   "description": "Read-only graph explorer for markdown-based agents, skills, and tools.",
-  "version": "0.1.0",
+  "version": "0.1.1",
+  "author": "Luiz A A Ferrarezi",
   "publisher": "lferrarezi",
   "license": "MIT",
   "engines": {
