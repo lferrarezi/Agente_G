@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.2.0 - 2026-05-02
+
+- Added Agente G Activity Bar sidebar with Agents, Skills, Tools, MCPs, and Warnings sections.
+- Added file watchers for automatic sidebar refresh.
+- Added agent and skill creation from templates.
+- Added duplicate, copy between `.agents` and `.claude`, delete confirmation, and status toggle actions for agents and skills.
+- Added MCP server listing, creation, and enable/disable toggling for local MCP configs.
+- Added `.agentgpack` and `.claudepack` export/import support.
+- Added configurable default creation location and registry reference URLs.
+
 ## 0.1.3 - 2026-05-02
 
 - Added an editor title bar button for Markdown files to open the Agente G graph without using the command palette.
