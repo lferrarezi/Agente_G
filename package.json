@@ -1,0 +1,103 @@
+{
+  "name": "agente-g",
+  "displayName": "Agente G",
+  "description": "Read-only graph explorer for markdown-based agents, skills, and tools.",
+  "version": "0.1.0",
+  "publisher": "lferrarezi",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.94.0"
+  },
+  "categories": [
+    "Other",
+    "Visualization"
+  ],
+  "keywords": [
+    "agents",
+    "skills",
+    "tools",
+    "graph",
+    "markdown"
+  ],
+  "activationEvents": [
+    "onCommand:agenteG.openGraph",
+    "onCommand:agenteG.refreshGraph"
+  ],
+  "main": "./out/extension/index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lferrarezi/agente_g.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lferrarezi/agente_g/issues"
+  },
+  "homepage": "https://github.com/lferrarezi/agente_g#readme",
+  "contributes": {
+    "commands": [
+      {
+        "command": "agenteG.openGraph",
+        "title": "Agente G: Open Agent Graph"
+      },
+      {
+        "command": "agenteG.refreshGraph",
+        "title": "Agente G: Refresh Agent Graph"
+      }
+    ],
+    "configuration": {
+      "title": "Agente G",
+      "properties": {
+        "agenteG.scanGlobs": {
+          "type": "array",
+          "default": [
+            ".agents/**/*.md",
+            "agents/**/*.md",
+            "skills/**/SKILL.md",
+            ".claude/**/skills/**/SKILL.md"
+          ],
+          "items": {
+            "type": "string"
+          },
+          "description": "Workspace-relative glob patterns scanned by Agente G."
+        },
+        "agenteG.maxFiles": {
+          "type": "number",
+          "default": 1000,
+          "minimum": 1,
+          "description": "Maximum number of markdown files scanned per workspace."
+        }
+      }
+    },
+    "menus": {
+      "commandPalette": [
+        {
+          "command": "agenteG.openGraph"
+        },
+        {
+          "command": "agenteG.refreshGraph"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "check": "npm run lint && npm run test && npm run compile",
+    "package": "vsce package --no-dependencies"
+  },
+  "dependencies": {
+    "cytoscape": "^3.33.3",
+    "gray-matter": "^4.0.3"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^25.6.0",
+    "@types/vscode": "^1.94.0",
+    "@vscode/vsce": "^3.9.1",
+    "eslint": "^10.3.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.59.1",
+    "vitest": "^4.1.5"
+  }
+}

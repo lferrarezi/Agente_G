@@ -1,0 +1,13 @@
+.vscode/**
+.git/**
+.gitignore
+node_modules/**
+!media/cytoscape.min.js
+src/**
+test/**
+docs/superpowers/**
+*.map
+**/*.map
+tsconfig*.json
+eslint.config.mjs
+vitest.config.ts
