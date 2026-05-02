@@ -96,12 +96,12 @@ npm run check
 npm run package
 ```
 
-A extensão empacotada é gerada como `agente-g-0.1.1.vsix`.
+A extensão empacotada é gerada como `agente-g-0.1.2.vsix`.
 
-*The packaged extension is emitted as `agente-g-0.1.1.vsix`.*
+*The packaged extension is emitted as `agente-g-0.1.2.vsix`.*
 
 ## Escopo
 
-A release `0.1.1` mantém o MVP intencionalmente read-only. Templates de criação, edição visual e geração assistida por IA ficam fora do MVP inicial.
+A release `0.1.2` mantém o MVP intencionalmente read-only. Templates de criação, edição visual e geração assistida por IA ficam fora do MVP inicial.
 
-*Release `0.1.1` keeps the MVP intentionally read-only. Creation templates, visual editing, and AI-assisted generation are outside the initial MVP.*
+*Release `0.1.2` keeps the MVP intentionally read-only. Creation templates, visual editing, and AI-assisted generation are outside the initial MVP.*
