@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.3 - 2026-05-02
+
+- Added an editor title bar button for Markdown files to open the Agente G graph without using the command palette.
+- Added command icons and categories for a clearer VSCode UI.
+
 ## 0.1.2 - 2026-05-02
 
 - Bundled the extension host code so runtime dependencies are included in the VSIX.

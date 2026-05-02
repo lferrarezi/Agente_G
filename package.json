@@ -2,7 +2,7 @@
   "name": "agente-g",
   "displayName": "Agente G",
   "description": "Read-only graph explorer for markdown-based agents, skills, and tools.",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "author": "Luiz A A Ferrarezi",
   "publisher": "lferrarezi",
   "license": "MIT",
@@ -37,11 +37,15 @@
     "commands": [
       {
         "command": "agenteG.openGraph",
-        "title": "Agente G: Open Agent Graph"
+        "title": "Agente G: Open Agent Graph",
+        "category": "Agente G",
+        "icon": "$(type-hierarchy-sub)"
       },
       {
         "command": "agenteG.refreshGraph",
-        "title": "Agente G: Refresh Agent Graph"
+        "title": "Agente G: Refresh Agent Graph",
+        "category": "Agente G",
+        "icon": "$(refresh)"
       }
     ],
     "configuration": {
@@ -75,6 +79,13 @@
         },
         {
           "command": "agenteG.refreshGraph"
+        }
+      ],
+      "editor/title": [
+        {
+          "command": "agenteG.openGraph",
+          "when": "resourceLangId == markdown",
+          "group": "navigation@1"
         }
       ]
     }

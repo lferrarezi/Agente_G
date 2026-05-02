@@ -30,15 +30,17 @@ Ela mantém os arquivos `.md` como fonte da verdade. O objetivo é melhorar nave
 *- Reports duplicate nodes, missing targets, and orphan nodes through VSCode diagnostics.*
 *- Runs entirely read-only in the first release.*
 
-## Comandos
+## Comandos e acesso rápido
 
 - `Agente G: Open Agent Graph`
 - `Agente G: Refresh Agent Graph`
+- Em arquivos Markdown, use também o botão do Agente G no topo do editor.
 
-*Commands*
+*Commands and quick access*
 
 *- `Agente G: Open Agent Graph`*
 *- `Agente G: Refresh Agent Graph`*
+*- In Markdown files, you can also use the Agente G button in the editor title bar.*
 
 ## Configuração
 
@@ -96,12 +98,12 @@ npm run check
 npm run package
 ```
 
-A extensão empacotada é gerada como `agente-g-0.1.2.vsix`.
+A extensão empacotada é gerada como `agente-g-0.1.3.vsix`.
 
-*The packaged extension is emitted as `agente-g-0.1.2.vsix`.*
+*The packaged extension is emitted as `agente-g-0.1.3.vsix`.*
 
 ## Escopo
 
-A release `0.1.2` mantém o MVP intencionalmente read-only. Templates de criação, edição visual e geração assistida por IA ficam fora do MVP inicial.
+A release `0.1.3` mantém o MVP intencionalmente read-only. Templates de criação, edição visual e geração assistida por IA ficam fora do MVP inicial.
 
-*Release `0.1.2` keeps the MVP intentionally read-only. Creation templates, visual editing, and AI-assisted generation are outside the initial MVP.*
+*Release `0.1.3` keeps the MVP intentionally read-only. Creation templates, visual editing, and AI-assisted generation are outside the initial MVP.*
